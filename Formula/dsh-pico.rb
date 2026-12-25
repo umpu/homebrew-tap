@@ -6,24 +6,24 @@ class DshPico < Formula
   on_macos do
     on_arm do
       url "https://github.com/umpu/dsh-pico/releases/download/v0.1.0/dsh-pico_darwin_arm64.tar.gz"
-      sha256 "e354c5e31ad9f633a417d7788d98804d4f145e78703e267d413167489faffcdc"
+      sha256 "954d0588f378b9b8bf1ffe2fddc710214dd442039b44a309a202838f43397c47"
     end
 
     on_intel do
       url "https://github.com/umpu/dsh-pico/releases/download/v0.1.0/dsh-pico_darwin_amd64.tar.gz"
-      sha256 "eab7f1f1f00196845379b30b0d95dcf39287e6dbbe522e79138b9b792d2d1520"
+      sha256 "9287adfa7295c6945ea48c63948608231d9643f054f793e7fba3a974b421ca5d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/umpu/dsh-pico/releases/download/v0.1.0/dsh-pico_linux_arm64.tar.gz"
-      sha256 "766a8036a182b9e64198471ee146bb27252ef221aa8a96d2d5e36a37cdab2a0a"
+      sha256 "4ba615b5baa17a8a01587a6e2d8655c7435c22cf05c7a1c04a8c47240f032aef"
     end
 
     on_intel do
       url "https://github.com/umpu/dsh-pico/releases/download/v0.1.0/dsh-pico_linux_amd64.tar.gz"
-      sha256 "c17c49e64ae0c1b5a075ae19e72f0656e7e8a2da55d3bcd6263172c9768fa78c"
+      sha256 "9df70ea214bf75867008ecd97130df8959c81f03c4724e80ffb6730198088cb3"
     end
   end
 
